@@ -130,7 +130,7 @@ class _TodaysPageState extends State<TodaysPage> {
               },
               icon: const Icon(Icons.save_rounded),
               style: IconButton.styleFrom(
-                backgroundColor: AppThemes.darkTheme.primaryColor,
+                backgroundColor: AppTheme.dark.primaryColor,
                 fixedSize: const Size(50, 50),
               ),
             ),
@@ -149,7 +149,7 @@ class _TodaysPageState extends State<TodaysPage> {
                   },
                   icon: const Icon(Icons.restaurant_rounded),
                   style: IconButton.styleFrom(
-                    backgroundColor: AppThemes.darkTheme.primaryColor,
+                    backgroundColor: AppTheme.dark.primaryColor,
                     fixedSize: const Size(50, 50),
                   ),
                 ),
@@ -165,7 +165,7 @@ class _TodaysPageState extends State<TodaysPage> {
                   },
                   icon: const Icon(Icons.sports_gymnastics_rounded),
                   style: IconButton.styleFrom(
-                    backgroundColor: AppThemes.darkTheme.primaryColor,
+                    backgroundColor: AppTheme.dark.primaryColor,
                     fixedSize: const Size(50, 50),
                   ),
                 ),
@@ -201,7 +201,7 @@ class _TodaysPageState extends State<TodaysPage> {
             padding: const EdgeInsets.all(16),
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(15),
-              color: AppThemes.darkTheme.hintColor.withOpacity(.2),
+              color: AppTheme.dark.hintColor.withOpacity(.2),
             ),
             child: CircularPercentIndicator(
               animation: true,

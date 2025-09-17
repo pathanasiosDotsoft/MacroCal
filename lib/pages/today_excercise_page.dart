@@ -66,7 +66,7 @@ class _TodayExcerciseState extends State<TodayExcercise> {
           tr('activities_page.title'),
           style: appBarStyle(),
         ),
-        backgroundColor: AppThemes.darkTheme.scaffoldBackgroundColor,
+        backgroundColor: AppTheme.dark.scaffoldBackgroundColor,
       ),
       body: Column(
         children: [
@@ -100,7 +100,7 @@ class _TodayExcerciseState extends State<TodayExcercise> {
         height: 62,
         decoration: BoxDecoration(
           borderRadius: BorderRadius.circular(20),
-          border: Border.all(width: 2, color: AppThemes.darkTheme.primaryColor),
+          border: Border.all(width: 2, color: AppTheme.dark.primaryColor),
         ),
         child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -139,8 +139,8 @@ class _TodayExcerciseState extends State<TodayExcercise> {
                         textAlign: TextAlign.center,
                         textAlignVertical: TextAlignVertical.center,
                         decoration: InputDecoration(
-                          hoverColor: AppThemes.darkTheme.canvasColor,
-                          fillColor: AppThemes.darkTheme.disabledColor,
+                          hoverColor: AppTheme.dark.canvasColor,
+                          fillColor: AppTheme.dark.disabledColor,
                         ),
                       ),
                     ),

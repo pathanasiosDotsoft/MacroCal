@@ -31,12 +31,12 @@ class _HistoricalPageState extends State<HistoricalPage> {
                 subTitle: 'Coming Soon!',
                 titleTextStyle: TextStyle(
                   fontSize: 22,
-                  color: AppThemes.darkTheme.primaryColor,
+                  color: AppTheme.dark.primaryColor,
                   fontWeight: FontWeight.w500,
                 ),
                 subtitleTextStyle: TextStyle(
                   fontSize: 18,
-                  color: AppThemes.darkTheme.primaryColor,
+                  color: AppTheme.dark.primaryColor,
                   fontWeight: FontWeight.w500,
                 ),
               ),
@@ -49,7 +49,7 @@ class _HistoricalPageState extends State<HistoricalPage> {
               onPressed: () {},
               icon: const Icon(Icons.restaurant_rounded),
               style: IconButton.styleFrom(
-                backgroundColor: AppThemes.darkTheme.primaryColor,
+                backgroundColor: AppTheme.dark.primaryColor,
                 fixedSize: const Size(50, 50),
               ),
             ),

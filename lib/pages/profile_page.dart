@@ -74,7 +74,7 @@ class _ProfilePageState extends State<ProfilePage> {
       appBar: const MajorPageAppBar(
         title: 'Profile',
       ),
-      backgroundColor: AppThemes.darkTheme.scaffoldBackgroundColor,
+      backgroundColor: AppTheme.dark.scaffoldBackgroundColor,
       body: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 16),
         child: Column(

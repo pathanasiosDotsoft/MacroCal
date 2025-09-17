@@ -31,7 +31,7 @@ final kSuccessfulUserRegistration = SnackBar(
 final kProductFoundSnackbar = SnackBar(
   content: Text(
     'Scanned Product has been registered successfully',
-    style: TextStyle(color: AppThemes.darkTheme.primaryColor),
+    style: TextStyle(color: AppTheme.dark.primaryColor),
   ),
   duration: const Duration(seconds: 3),
   action: SnackBarAction(

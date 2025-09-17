@@ -111,7 +111,7 @@ class _TodayConsumptionState extends State<TodayConsumption>
           tr('consumption_page.title'),
           style: appBarStyle(),
         ),
-        backgroundColor: AppThemes.darkTheme.scaffoldBackgroundColor,
+        backgroundColor: AppTheme.dark.scaffoldBackgroundColor,
       ),
       body: Column(
         children: [
@@ -158,7 +158,7 @@ class _TodayConsumptionState extends State<TodayConsumption>
                     backgroundColor: (isUnconsumedTabSelected()
                         ? null
                         : WidgetStateProperty.all<Color>(
-                            AppThemes.darkTheme.disabledColor))),
+                            AppTheme.dark.disabledColor))),
                 onPressed: () {
                   if (isUnconsumedTabSelected()) {
                     indexesOfFiltered.clear();
@@ -206,7 +206,7 @@ class _TodayConsumptionState extends State<TodayConsumption>
             textInputAction: TextInputAction.done,
             style: const TextStyle(color: AppColors.kPrimaryColor),
             decoration: InputDecoration(
-              fillColor: AppThemes.darkTheme.canvasColor,
+              fillColor: AppTheme.dark.canvasColor,
               border: InputBorder.none,
               hintText: tr('consumption_page.top_action_bar.search_hint'),
               hintStyle: const TextStyle(
@@ -299,7 +299,7 @@ class _TodayConsumptionState extends State<TodayConsumption>
                 : 'No items included in your list yet',
             titleTextStyle: TextStyle(
               fontSize: 22,
-              color: AppThemes.darkTheme.primaryColor,
+              color: AppTheme.dark.primaryColor,
               fontWeight: FontWeight.w500,
             ),
           )
@@ -319,7 +319,7 @@ class _TodayConsumptionState extends State<TodayConsumption>
                   decoration: BoxDecoration(
                     borderRadius: BorderRadius.circular(20),
                     border: Border.all(
-                        width: 2, color: AppThemes.darkTheme.primaryColor),
+                        width: 2, color: AppTheme.dark.primaryColor),
                   ),
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -380,9 +380,9 @@ class _TodayConsumptionState extends State<TodayConsumption>
                                   textAlign: TextAlign.center,
                                   textAlignVertical: TextAlignVertical.center,
                                   decoration: InputDecoration(
-                                    hoverColor: AppThemes.darkTheme.canvasColor,
+                                    hoverColor: AppTheme.dark.canvasColor,
                                     fillColor:
-                                        AppThemes.darkTheme.disabledColor,
+                                        AppTheme.dark.disabledColor,
                                   ),
                                 ),
                               ),
@@ -404,12 +404,12 @@ class _TodayConsumptionState extends State<TodayConsumption>
       subTitle: tr('consumption_page.empty_page.subTitle'),
       titleTextStyle: TextStyle(
         fontSize: 22,
-        color: AppThemes.darkTheme.primaryColor,
+        color: AppTheme.dark.primaryColor,
         fontWeight: FontWeight.w500,
       ),
       subtitleTextStyle: TextStyle(
         fontSize: 14,
-        color: AppThemes.darkTheme.primaryColor,
+        color: AppTheme.dark.primaryColor,
       ),
     );
   }

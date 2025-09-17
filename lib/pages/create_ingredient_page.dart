@@ -235,7 +235,7 @@ class _CreateOrEditIngredientPageState
               : tr('ingredients_page.titles.add'),
           style: appBarStyle(),
         ),
-        backgroundColor: AppThemes.darkTheme.scaffoldBackgroundColor,
+        backgroundColor: AppTheme.dark.scaffoldBackgroundColor,
         actions: [
           if (!widget.isEdit)
             Padding(

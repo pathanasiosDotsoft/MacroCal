@@ -15,7 +15,7 @@ class SettingsPage extends StatelessWidget {
           tr('settings_page.title'),
           style: appBarStyle(),
         ),
-        backgroundColor: AppThemes.darkTheme.scaffoldBackgroundColor,
+        backgroundColor: AppTheme.dark.scaffoldBackgroundColor,
       ),
       body: const Center(
         child: LanguageSwitch(),

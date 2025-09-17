@@ -48,7 +48,7 @@ class _IngredientDetailsPageState extends State<IngredientDetailsPage> {
           tr('ingredient_details.title'),
           style: appBarStyle(),
         ),
-        backgroundColor: AppThemes.darkTheme.scaffoldBackgroundColor,
+        backgroundColor: AppTheme.dark.scaffoldBackgroundColor,
       ),
       body: PageDismissWraper(
         child: Container(
@@ -142,7 +142,7 @@ class _IngredientDetailsPageState extends State<IngredientDetailsPage> {
         width: double.maxFinite,
         decoration: BoxDecoration(
             border:
-                Border.all(color: AppThemes.darkTheme.primaryColor, width: 2),
+                Border.all(color: AppTheme.dark.primaryColor, width: 2),
             borderRadius: BorderRadius.circular(12)),
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,

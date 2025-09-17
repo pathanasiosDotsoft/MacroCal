@@ -28,7 +28,7 @@ class _MajorPageAppBarState extends State<MajorPageAppBar> {
         widget.title,
         style: const TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
       ),
-      backgroundColor: AppThemes.darkTheme.scaffoldBackgroundColor,
+      backgroundColor: AppTheme.dark.scaffoldBackgroundColor,
       actions: [
         IconButton(
           icon: const Icon(Icons.settings_rounded),

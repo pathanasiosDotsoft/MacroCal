@@ -62,8 +62,7 @@ class _MacroCalState extends State<MacroCal> with WidgetsBindingObserver {
       supportedLocales: context.supportedLocales,
       localizationsDelegates: context.localizationDelegates,
       debugShowCheckedModeBanner: false,
-      theme: AppThemes.darkTheme,
-      darkTheme: AppThemes.darkTheme,
+      theme: AppTheme.dark,
       home: const DefaultTabController(
         length: 4,
         animationDuration: Duration(milliseconds: 300),

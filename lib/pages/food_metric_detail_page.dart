@@ -23,7 +23,7 @@ class FoodMetricDetailsPage extends StatelessWidget {
           title,
           style: appBarStyle(),
         ),
-        backgroundColor: AppThemes.darkTheme.scaffoldBackgroundColor,
+        backgroundColor: AppTheme.dark.scaffoldBackgroundColor,
       ),
       body: PageDismissWraper(
         child: Container(

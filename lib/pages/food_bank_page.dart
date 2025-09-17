@@ -115,7 +115,7 @@ class _IngredientsPageViewState extends State<FoodBankPage> {
           size: 30,
         ),
         style: IconButton.styleFrom(
-          backgroundColor: AppThemes.darkTheme.primaryColor,
+          backgroundColor: AppTheme.dark.primaryColor,
           fixedSize: const Size(50, 50),
         ),
       ),
@@ -185,7 +185,7 @@ class _IngredientsPageViewState extends State<FoodBankPage> {
             textInputAction: TextInputAction.done,
             style: const TextStyle(color: AppColors.kPrimaryColor),
             decoration: InputDecoration(
-              fillColor: AppThemes.darkTheme.canvasColor,
+              fillColor: AppTheme.dark.canvasColor,
               border: InputBorder.none,
               hintText: tr('foods_page.top_action_bar.search_hint'),
               hintStyle: const TextStyle(
@@ -229,7 +229,7 @@ class _IngredientsPageViewState extends State<FoodBankPage> {
                   : tr('foods_page.empty_page.title_no_items'),
               titleTextStyle: TextStyle(
                 fontSize: 22,
-                color: AppThemes.darkTheme.primaryColor,
+                color: AppTheme.dark.primaryColor,
                 fontWeight: FontWeight.w500,
               ),
             )
@@ -289,7 +289,7 @@ class _IngredientsPageViewState extends State<FoodBankPage> {
           // width: 48,
           height: 48,
           decoration: BoxDecoration(
-              color: AppThemes.darkTheme.primaryColor,
+              color: AppTheme.dark.primaryColor,
               borderRadius: BorderRadius.circular(12)),
           child: Center(
             child: Text(

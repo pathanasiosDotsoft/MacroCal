@@ -59,7 +59,7 @@ class _DateSelectionDialogState extends State<DateSelectionDialog> {
                     decoration: BoxDecoration(
                         borderRadius: BorderRadius.circular(12),
                         border: Border.all(
-                            width: 2, color: AppThemes.darkTheme.primaryColor)),
+                            width: 2, color: AppTheme.dark.primaryColor)),
                     child: Row(
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
@@ -68,14 +68,14 @@ class _DateSelectionDialogState extends State<DateSelectionDialog> {
                             Text(
                               'Archive For:',
                               style: TextStyle(
-                                  color: AppThemes.darkTheme.primaryColor),
+                                  color: AppTheme.dark.primaryColor),
                             ),
                             const SizedBox(
                               width: 8,
                             ),
                             Icon(
                               Icons.calendar_month_rounded,
-                              color: AppThemes.darkTheme.primaryColor,
+                              color: AppTheme.dark.primaryColor,
                             ),
                           ],
                         ),
@@ -84,7 +84,7 @@ class _DateSelectionDialogState extends State<DateSelectionDialog> {
                               .format(selectedDate ?? DateTime.now()),
                           style: TextStyle(
                               fontWeight: FontWeight.bold,
-                              color: AppThemes.darkTheme.primaryColor),
+                              color: AppTheme.dark.primaryColor),
                         )
                       ],
                     ),
@@ -155,7 +155,7 @@ class _DateSelectionDialogState extends State<DateSelectionDialog> {
           },
           child: Text(
             'Complete',
-            style: TextStyle(color: AppThemes.darkTheme.primaryColor),
+            style: TextStyle(color: AppTheme.dark.primaryColor),
           ),
         ),
       ],

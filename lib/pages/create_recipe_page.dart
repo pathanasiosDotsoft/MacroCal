@@ -37,7 +37,7 @@ class _CreateRecipePageState extends State<CreateRecipePage>
           'Create Recipe',
           style: appBarStyle(),
         ),
-        backgroundColor: AppThemes.darkTheme.scaffoldBackgroundColor,
+        backgroundColor: AppTheme.dark.scaffoldBackgroundColor,
       ),
       body: Column(children: [scrollableFoodList()]),
       bottomNavigationBar: bottomSideNavbar(),
