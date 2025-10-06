@@ -48,6 +48,8 @@ dependencies:
       ref: master 
   percent_indicator: ^4.2.3
   flex_color_scheme: ^8.2.0
+  flutter_native_splash: ^2.4.6
+  flutter_launcher_icons: ^0.14.4
 
 dev_dependencies:
   flutter_test:
@@ -62,6 +64,28 @@ dev_dependencies:
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
+
+flutter_native_splash:
+  color: "#37474F" # Background color in hex
+  image: assets/images/logo.png
+  android: true
+  ios: true
+  android_12:
+    color: "#37474F"
+    # image: assets/pngs/logo_1152.png
+  
+
+flutter_launcher_icons:
+  android: 
+    generate: true
+    image_path: assets/images/logo.png
+    background_color: "#37474F"
+  ios: 
+    generate: true
+    image_path: assets/images/logo.png
+    # background_color: "#093B6A"
+  image_path: assets/images/logo.png
+  min_sdk_android: 21 # android min sdk min:16, default 21
 
 # The following section is specific to Flutter packages.
 flutter:
