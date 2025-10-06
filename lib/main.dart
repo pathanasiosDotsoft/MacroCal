@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:macro_cal_public/controllers/data_controller.dart';
-import 'package:macro_cal_public/pages/main_page.dart';
-import 'package:macro_cal_public/miscellaneous/storage.dart';
-import 'package:macro_cal_public/themes/app_themes.dart';
+import 'package:MacroCal/controllers/data_controller.dart';
+import 'package:MacroCal/pages/main_page.dart';
+import 'package:MacroCal/miscellaneous/storage.dart';
+import 'package:MacroCal/themes/app_themes.dart';
 import 'package:get_storage/get_storage.dart';
 import 'package:easy_localization/easy_localization.dart';
 

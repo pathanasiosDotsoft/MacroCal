@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:macro_cal_public/controllers/data_controller.dart';
-import 'package:macro_cal_public/dialogs/date_selection_dialog.dart';
-import 'package:macro_cal_public/miscellaneous/appbars.dart';
-import 'package:macro_cal_public/miscellaneous/functions.dart';
-import 'package:macro_cal_public/pages/today_consumption_page.dart';
-import 'package:macro_cal_public/pages/today_excercise_page.dart';
-import 'package:macro_cal_public/themes/app_themes.dart';
+import 'package:MacroCal/controllers/data_controller.dart';
+import 'package:MacroCal/dialogs/date_selection_dialog.dart';
+import 'package:MacroCal/miscellaneous/appbars.dart';
+import 'package:MacroCal/miscellaneous/functions.dart';
+import 'package:MacroCal/pages/today_consumption_page.dart';
+import 'package:MacroCal/pages/today_excercise_page.dart';
+import 'package:MacroCal/themes/app_themes.dart';
 import 'package:percent_indicator/percent_indicator.dart';
 import 'package:easy_localization/easy_localization.dart';
 

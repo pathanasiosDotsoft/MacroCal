@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:macro_cal_public/miscellaneous/functions.dart';
-import 'package:macro_cal_public/miscellaneous/images.dart';
-import 'package:macro_cal_public/themes/app_themes.dart';
+import 'package:MacroCal/miscellaneous/functions.dart';
+import 'package:MacroCal/miscellaneous/images.dart';
+import 'package:MacroCal/themes/app_themes.dart';
 
 class CreateRecipePage extends StatefulWidget {
   const CreateRecipePage({super.key});

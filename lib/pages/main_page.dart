@@ -1,11 +1,11 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
-import 'package:macro_cal_public/miscellaneous/images.dart';
-import 'package:macro_cal_public/pages/food_bank_page.dart';
-import 'package:macro_cal_public/miscellaneous/functions.dart';
-import 'package:macro_cal_public/pages/profile_page.dart';
-import 'package:macro_cal_public/pages/historical_page.dart';
-import 'package:macro_cal_public/pages/today_overview_page.dart';
+import 'package:MacroCal/miscellaneous/images.dart';
+import 'package:MacroCal/pages/food_bank_page.dart';
+import 'package:MacroCal/miscellaneous/functions.dart';
+import 'package:MacroCal/pages/profile_page.dart';
+import 'package:MacroCal/pages/historical_page.dart';
+import 'package:MacroCal/pages/today_overview_page.dart';
 
 class MainPage extends StatefulWidget {
   const MainPage({super.key});

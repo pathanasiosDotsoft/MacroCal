@@ -1,12 +1,12 @@
 import 'package:get_storage/get_storage.dart';
-import 'package:macro_cal_public/controllers/data_controller.dart';
-import 'package:macro_cal_public/miscellaneous/functions.dart';
-import 'package:macro_cal_public/miscellaneous/storage.dart' as storage;
+import 'package:MacroCal/controllers/data_controller.dart';
+import 'package:MacroCal/miscellaneous/functions.dart';
+import 'package:MacroCal/miscellaneous/storage.dart' as storage;
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:intl/intl.dart';
-import 'package:macro_cal_public/themes/app_colors.dart';
-import 'package:macro_cal_public/themes/app_themes.dart';
+import 'package:MacroCal/themes/app_colors.dart';
+import 'package:MacroCal/themes/app_themes.dart';
 
 class DateSelectionDialog extends StatefulWidget {
   const DateSelectionDialog({super.key});

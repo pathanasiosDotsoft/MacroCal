@@ -1,9 +1,9 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
-import 'package:macro_cal_public/miscellaneous/appbars.dart';
-import 'package:macro_cal_public/miscellaneous/functions.dart';
-import 'package:macro_cal_public/miscellaneous/storage.dart' as storage;
-import 'package:macro_cal_public/themes/app_themes.dart';
+import 'package:MacroCal/miscellaneous/appbars.dart';
+import 'package:MacroCal/miscellaneous/functions.dart';
+import 'package:MacroCal/miscellaneous/storage.dart' as storage;
+import 'package:MacroCal/themes/app_themes.dart';
 
 class ProfilePage extends StatefulWidget {
   const ProfilePage({super.key});

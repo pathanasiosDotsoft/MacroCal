@@ -1,8 +1,8 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
-import 'package:macro_cal_public/components/language_switch.dart';
-import 'package:macro_cal_public/miscellaneous/functions.dart';
-import 'package:macro_cal_public/themes/app_themes.dart';
+import 'package:MacroCal/components/language_switch.dart';
+import 'package:MacroCal/miscellaneous/functions.dart';
+import 'package:MacroCal/themes/app_themes.dart';
 
 class SettingsPage extends StatelessWidget {
   const SettingsPage({super.key});

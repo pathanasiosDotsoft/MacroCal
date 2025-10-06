@@ -5,13 +5,13 @@ import 'package:easy_localization/easy_localization.dart';
 import 'package:empty_widget/empty_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:macro_cal_public/controllers/data_controller.dart';
-import 'package:macro_cal_public/miscellaneous/appbars.dart';
-import 'package:macro_cal_public/miscellaneous/functions.dart';
-import 'package:macro_cal_public/pages/create_ingredient_page.dart';
-import 'package:macro_cal_public/pages/ingredient_details_page.dart';
-import 'package:macro_cal_public/themes/app_colors.dart';
-import 'package:macro_cal_public/themes/app_themes.dart';
+import 'package:MacroCal/controllers/data_controller.dart';
+import 'package:MacroCal/miscellaneous/appbars.dart';
+import 'package:MacroCal/miscellaneous/functions.dart';
+import 'package:MacroCal/pages/create_ingredient_page.dart';
+import 'package:MacroCal/pages/ingredient_details_page.dart';
+import 'package:MacroCal/themes/app_colors.dart';
+import 'package:MacroCal/themes/app_themes.dart';
 
 class FoodBankPage extends StatefulWidget {
   const FoodBankPage({

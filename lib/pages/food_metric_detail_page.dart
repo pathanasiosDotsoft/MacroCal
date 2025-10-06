@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:macro_cal_public/miscellaneous/functions.dart';
-import 'package:macro_cal_public/themes/app_themes.dart';
-import 'package:macro_cal_public/wrappers/dismiss_page.dart';
+import 'package:MacroCal/miscellaneous/functions.dart';
+import 'package:MacroCal/themes/app_themes.dart';
+import 'package:MacroCal/wrappers/dismiss_page.dart';
 
 class FoodMetricDetailsPage extends StatelessWidget {
   const FoodMetricDetailsPage(

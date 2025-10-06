@@ -1,12 +1,12 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:macro_cal_public/controllers/data_controller.dart';
-import 'package:macro_cal_public/miscellaneous/functions.dart';
-import 'package:macro_cal_public/miscellaneous/images.dart';
-import 'package:macro_cal_public/miscellaneous/storage.dart' as storage;
-import 'package:macro_cal_public/themes/app_colors.dart';
-import 'package:macro_cal_public/themes/app_themes.dart';
+import 'package:MacroCal/controllers/data_controller.dart';
+import 'package:MacroCal/miscellaneous/functions.dart';
+import 'package:MacroCal/miscellaneous/images.dart';
+import 'package:MacroCal/miscellaneous/storage.dart' as storage;
+import 'package:MacroCal/themes/app_colors.dart';
+import 'package:MacroCal/themes/app_themes.dart';
 import 'package:empty_widget/empty_widget.dart';
 
 class TodayConsumption extends StatefulWidget {

@@ -1,9 +1,9 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:empty_widget/empty_widget.dart';
 import 'package:flutter/material.dart';
-import 'package:macro_cal_public/miscellaneous/appbars.dart';
-import 'package:macro_cal_public/miscellaneous/images.dart';
-import 'package:macro_cal_public/themes/app_themes.dart';
+import 'package:MacroCal/miscellaneous/appbars.dart';
+import 'package:MacroCal/miscellaneous/images.dart';
+import 'package:MacroCal/themes/app_themes.dart';
 
 class HistoricalPage extends StatefulWidget {
   const HistoricalPage({super.key});

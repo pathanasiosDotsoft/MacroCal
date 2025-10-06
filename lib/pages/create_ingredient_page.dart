@@ -4,13 +4,13 @@ import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
-import 'package:macro_cal_public/components/barcode_scanner.dart';
-import 'package:macro_cal_public/miscellaneous/snackbars.dart';
-import 'package:macro_cal_public/controllers/data_controller.dart';
-import 'package:macro_cal_public/miscellaneous/functions.dart';
-import 'package:macro_cal_public/models/ingredient.dart';
-import 'package:macro_cal_public/miscellaneous/storage.dart' as storage;
-import 'package:macro_cal_public/themes/app_themes.dart';
+import 'package:MacroCal/components/barcode_scanner.dart';
+import 'package:MacroCal/miscellaneous/snackbars.dart';
+import 'package:MacroCal/controllers/data_controller.dart';
+import 'package:MacroCal/miscellaneous/functions.dart';
+import 'package:MacroCal/models/ingredient.dart';
+import 'package:MacroCal/miscellaneous/storage.dart' as storage;
+import 'package:MacroCal/themes/app_themes.dart';
 import 'package:http/http.dart' as http;
 
 class CreateOrEditIngredientPage extends StatefulWidget {

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:macro_cal_public/models/historical_measurement.dart';
+import 'package:MacroCal/models/historical_measurement.dart';
 import '../controllers/data_controller.dart';
 
 //! Spacing/Responsiveness

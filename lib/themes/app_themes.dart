@@ -39,7 +39,7 @@ abstract final class AppTheme {
   static ThemeData dark = FlexThemeData.dark(
     // Using FlexColorScheme built-in FlexScheme enum based colors.
     scheme: FlexScheme.shadGreen,
-    scaffoldBackground: Colors.blueGrey.shade800,
+    scaffoldBackground: Colors.blueGrey.shade900,
     // Component theme configurations for dark mode.
     subThemesData: const FlexSubThemesData(
       interactionEffects: true,

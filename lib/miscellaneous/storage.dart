@@ -2,10 +2,10 @@ import 'dart:convert';
 
 import 'package:get/get.dart';
 import 'package:get_storage/get_storage.dart';
-import 'package:macro_cal_public/controllers/data_controller.dart';
-import 'package:macro_cal_public/models/activity.dart';
-import 'package:macro_cal_public/models/historical_measurement.dart';
-import 'package:macro_cal_public/models/ingredient.dart';
+import 'package:MacroCal/controllers/data_controller.dart';
+import 'package:MacroCal/models/activity.dart';
+import 'package:MacroCal/models/historical_measurement.dart';
+import 'package:MacroCal/models/ingredient.dart';
 
 final DataController dataController = Get.put(DataController());
 

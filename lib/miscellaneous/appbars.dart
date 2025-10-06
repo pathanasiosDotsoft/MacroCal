@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:macro_cal_public/controllers/data_controller.dart';
-import 'package:macro_cal_public/pages/settings_page.dart';
-import 'package:macro_cal_public/themes/app_themes.dart';
+import 'package:MacroCal/controllers/data_controller.dart';
+import 'package:MacroCal/pages/settings_page.dart';
+import 'package:MacroCal/themes/app_themes.dart';
 
 class MajorPageAppBar extends StatefulWidget implements PreferredSizeWidget {
   final String title;

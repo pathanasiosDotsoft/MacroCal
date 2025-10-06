@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:macro_cal_public/themes/app_colors.dart';
+import 'package:MacroCal/themes/app_colors.dart';
 
 class TextDivider extends StatelessWidget {
   final String text;

@@ -1,7 +1,7 @@
 import 'package:get/get.dart';
-import 'package:macro_cal_public/models/activity.dart';
-import 'package:macro_cal_public/models/historical_measurement.dart';
-import 'package:macro_cal_public/models/ingredient.dart';
+import 'package:MacroCal/models/activity.dart';
+import 'package:MacroCal/models/historical_measurement.dart';
+import 'package:MacroCal/models/ingredient.dart';
 
 class DataController extends GetxController {
   RxBool isUserLogedIn = true.obs;

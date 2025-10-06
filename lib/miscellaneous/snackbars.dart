@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:macro_cal_public/themes/app_themes.dart';
+import 'package:MacroCal/themes/app_themes.dart';
 
 final kInvalidEmailFormSnackbar = SnackBar(
   content: const Text('Error: Invalid email form'),

@@ -1,4 +1,4 @@
-import 'package:macro_cal_public/models/ingredient.dart';
+import 'package:MacroCal/models/ingredient.dart';
 
 class Recipe {
   String? recipeName;
