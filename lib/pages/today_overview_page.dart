@@ -1,3 +1,4 @@
+import 'package:MacroCal/miscellaneous/locales_consts.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:MacroCal/controllers/data_controller.dart';
@@ -78,7 +79,7 @@ class _TodaysPageState extends State<TodaysPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: MajorPageAppBar(
-        title: '${tr('overview_page.title')}:  $formatedDate',
+        title: '${LocaleConsts.overviewPageTitle}:  $formatedDate',
       ),
       body: Stack(
         children: [
@@ -87,32 +88,34 @@ class _TodaysPageState extends State<TodaysPage> {
             child: Obx(
               () => ListView(
                 children: [
-                  SectionHeader(tr('overview_page.intake')),
+                  SectionHeader(tr(LocaleConsts.overviewPageIntake)),
                   CaloriesOverview(),
-                  SectionHeader(tr('overview_page.healthy')),
+                  SectionHeader(tr(LocaleConsts.overviewPageHealthy)),
                   horizontalMetricOverview(
-                      tr('overview_page.nutrients.protein'),
+                      tr(LocaleConsts.overviewPageNutrientsProtein),
                       dataController.dailyProteins.value,
                       dataController.proteinConsumed.value,
                       true),
                   horizontalMetricOverview(
-                      tr('overview_page.nutrients.fiber'),
+                      tr(LocaleConsts.overviewPageNutrientsFiber),
                       dataController.dailyFiber.value,
                       dataController.fiberConsumed.value,
                       true),
-                  SectionHeader(tr('overview_page.unhealthy')),
+                  SectionHeader(
+                    tr(LocaleConsts.overviewPageUnhealthy),
+                  ),
                   horizontalMetricOverview(
-                      tr('overview_page.nutrients.sugars'),
+                      tr(LocaleConsts.overviewPageNutrientsSugars),
                       calculateMacroFromPercentile(unitCalories: 4),
                       dataController.sugarsConsumed.value,
                       false),
                   horizontalMetricOverview(
-                      tr('overview_page.nutrients.saturated'),
+                      tr(LocaleConsts.overviewPageNutrientsSaturated),
                       calculateMacroFromPercentile(unitCalories: 9),
                       dataController.saturatedConsumed.value,
                       false),
                   horizontalMetricOverview(
-                      tr('overview_page.nutrients.salt'),
+                      tr(LocaleConsts.overviewPageNutrientsSalt),
                       dataController.sodiumLimit.value,
                       dataController.sodiumConsumed.value,
                       false),
@@ -219,7 +222,7 @@ class _TodaysPageState extends State<TodaysPage> {
                         fontWeight: FontWeight.bold, fontSize: 18),
                   ),
                   Text(
-                    tr('overview_page.intake_info.kcal'),
+                    tr(LocaleConsts.overviewPageIntakeInfoKcal),
                     style: const TextStyle(
                         fontWeight: FontWeight.bold, fontSize: 14),
                   ),
@@ -229,8 +232,9 @@ class _TodaysPageState extends State<TodaysPage> {
                       children: [
                         Text(
                           (caloryCirclePercentile() == 1.0)
-                              ? tr('overview_page.intake_info.exceeding')
-                              : tr('overview_page.intake_info.remaining'),
+                              ? tr(LocaleConsts.overviewPageIntakeInfoExceeding)
+                              : tr(
+                                  LocaleConsts.overviewPageIntakeInfoRemaining),
                           style: TextStyle(
                               fontWeight: FontWeight.bold,
                               color: assignItemColor(
@@ -284,8 +288,8 @@ class _TodaysPageState extends State<TodaysPage> {
                 fontSize: 18,
                 fontWeight: FontWeight.bold,
                 color: isLimitSurpassed(max, current)
-                    ? (title == tr('overview_page.nutrients.protein') ||
-                            title == tr('overview_page.nutrients.fiber'))
+                    ? (title == tr(LocaleConsts.overviewPageNutrientsProtein) ||
+                            title == tr(LocaleConsts.overviewPageNutrientsFiber))
                         ? Colors.green
                         : assignItemColor(max, current, isMacro)
                     : Colors.white),
@@ -305,8 +309,8 @@ class _TodaysPageState extends State<TodaysPage> {
             ),
             animationDuration: 1000,
             progressColor: isLimitSurpassed(max, current)
-                ? (title == tr('overview_page.nutrients.protein') ||
-                        title == tr('overview_page.nutrients.fiber'))
+                ? (title == tr(LocaleConsts.overviewPageNutrientsProtein) ||
+                        title == tr(LocaleConsts.overviewPageNutrientsFiber))
                     ? Colors.green
                     : assignItemColor(max, current, isMacro)
                 : assignItemColor(max, current, isMacro),

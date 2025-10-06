@@ -201,6 +201,7 @@ class _TodayExcerciseState extends State<TodayExcercise> {
               },
               child: Text(
                 tr('activities_page.reset_values_dialog.cancel'),
+                style: const TextStyle(color: AppColors.red),
               ),
             ),
             TextButton(

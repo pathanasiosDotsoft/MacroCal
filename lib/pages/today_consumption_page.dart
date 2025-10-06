@@ -139,7 +139,8 @@ class _TodayConsumptionState extends State<TodayConsumption>
                   },
                   child: Text(
                     tr('consumption_page.top_action_bar.reset_values'),
-                    // style: const TextStyle(color: AppColors.confirmationButtonsColor),
+                    style: const TextStyle(color: AppColors.orange),
+
                   )),
               ElevatedButton(
                   onPressed: () {
@@ -429,6 +430,7 @@ class _TodayConsumptionState extends State<TodayConsumption>
               },
               child: Text(
                 tr('consumption_page.reset_values_dialog.cancel'),
+                style: const TextStyle(color: AppColors.red),
               ),
             ),
             TextButton(

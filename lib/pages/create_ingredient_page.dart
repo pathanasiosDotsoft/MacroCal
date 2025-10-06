@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:MacroCal/miscellaneous/locales_consts.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -231,8 +232,8 @@ class _CreateOrEditIngredientPageState
       appBar: AppBar(
         title: Text(
           widget.isEdit
-              ? tr('ingredients_page.titles.edit')
-              : tr('ingredients_page.titles.add'),
+              ? tr(LocaleConsts.ingredeintsPageTitleEdit)
+              : tr(LocaleConsts.ingredientsPageTitleAdd),
           style: appBarStyle(),
         ),
         backgroundColor: AppTheme.dark.scaffoldBackgroundColor,

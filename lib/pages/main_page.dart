@@ -1,3 +1,4 @@
+import 'package:MacroCal/miscellaneous/locales_consts.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:MacroCal/miscellaneous/images.dart';
@@ -27,7 +28,7 @@ class _MainPageState extends State<MainPage> {
                 width: navTabsImageSize,
                 height: navTabsImageSize,
               ),
-              text: tr('tab_bar.overview'),
+              text: LocaleConsts.tabbarOverview.tr()
             ),
             Tab(
               icon: Image.asset(
@@ -35,7 +36,7 @@ class _MainPageState extends State<MainPage> {
                 width: navTabsImageSize,
                 height: navTabsImageSize,
               ),
-              text: tr('tab_bar.food_bank'),
+              text: LocaleConsts.tabbarFoodbank.tr()
             ),
             Tab(
               icon: Image.asset(
@@ -43,7 +44,7 @@ class _MainPageState extends State<MainPage> {
                 width: navTabsImageSize,
                 height: navTabsImageSize,
               ),
-              text: tr('tab_bar.historical'),
+              text: LocaleConsts.tabbarHistorical.tr()
             ),
             Tab(
               icon: Image.asset(
@@ -51,7 +52,7 @@ class _MainPageState extends State<MainPage> {
                 width: navTabsImageSize,
                 height: navTabsImageSize,
               ),
-              text: tr('tab_bar.profile'),
+              text: LocaleConsts.tabbarProfile.tr()
             ),
           ],
         ),
